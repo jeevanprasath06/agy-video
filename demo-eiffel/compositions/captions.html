@@ -1,0 +1,108 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Montserrat", sans-serif;
+    }
+    #cap-stage {
+      position: absolute;
+      inset: 0;
+      overflow: visible;
+    }
+    .cap-group {
+      position: absolute;
+      top: 1118px;
+      left: 264px;
+      width: 512px;
+      text-align: center;
+      overflow: visible;
+      opacity: 0;
+      visibility: hidden;
+      font-weight: 900;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--captionColor, #facc15);
+      text-shadow:
+        -3px -3px 0 #141210,
+         3px -3px 0 #141210,
+        -3px  3px 0 #141210,
+         3px  3px 0 #141210,
+         0px -3px 0 #141210,
+         0px  3px 0 #141210,
+        -3px  0px 0 #141210,
+         3px  0px 0 #141210,
+         0px  7px 14px rgba(0, 0, 0, 0.92);
+    }
+    .cap-em {
+      color: #fff3b0;
+      display: inline-block;
+    }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-stage" class="clip" data-start="0" data-duration="21.5">
+      <div id="cap-1" class="cap-group">In <span class="cap-em">1925,</span></div>
+      <div id="cap-2" class="cap-group">one man <span class="cap-em">sold</span> the Eiffel Tower</div>
+      <div id="cap-3" class="cap-group">for <span class="cap-em">scrap metal.</span></div>
+      <div id="cap-4" class="cap-group">He forged <span class="cap-em">government stationery</span></div>
+      <div id="cap-5" class="cap-group">and told <span class="cap-em">five</span> scrap dealers</div>
+      <div id="cap-6" class="cap-group">Paris couldn't afford the upkeep.</div>
+      <div id="cap-7" class="cap-group">One dealer <span class="cap-em">handed over</span></div>
+      <div id="cap-8" class="cap-group">a suitcase packed with <span class="cap-em">cash.</span></div>
+      <div id="cap-9" class="cap-group">He fled to <span class="cap-em">Vienna</span></div>
+      <div id="cap-10" class="cap-group">waiting for headlines—<span class="cap-em">nothing.</span></div>
+      <div id="cap-11" class="cap-group">The victim was <span class="cap-em">too embarrassed</span></div>
+      <div id="cap-12" class="cap-group">to <span class="cap-em">report it.</span></div>
+      <div id="cap-13" class="cap-group">So he went right back to <span class="cap-em">Paris</span></div>
+      <div id="cap-14" class="cap-group">and <span class="cap-em">sold it again.</span></div>
+    </div>
+  </div>
+  <script>
+    const groups = [
+      { id: "#cap-1", start: 0.20, end: 1.65 },
+      { id: "#cap-2", start: 1.65, end: 3.12 },
+      { id: "#cap-3", start: 3.12, end: 4.18 },
+      { id: "#cap-4", start: 4.45, end: 5.88 },
+      { id: "#cap-5", start: 5.88, end: 7.24 },
+      { id: "#cap-6", start: 7.24, end: 8.98 },
+      { id: "#cap-7", start: 9.32, end: 10.45 },
+      { id: "#cap-8", start: 10.45, end: 11.88 },
+      { id: "#cap-9", start: 12.28, end: 13.28 },
+      { id: "#cap-10", start: 13.28, end: 14.72 },
+      { id: "#cap-11", start: 15.10, end: 16.38 },
+      { id: "#cap-12", start: 16.38, end: 17.25 },
+      { id: "#cap-13", start: 17.46, end: 18.88 },
+      { id: "#cap-14", start: 18.88, end: 21.10 },
+    ];
+
+    const tl = gsap.timeline({ paused: true });
+
+    for (const g of groups) {
+      const el = document.querySelector(g.id);
+      const { fontSize } = window.__hyperframes.fitTextFontSize(el.textContent.trim(), {
+        fontFamily: "Montserrat",
+        fontWeight: 900,
+        maxWidth: 500,
+        baseSize: 56,
+        minSize: 40,
+      });
+      el.style.fontSize = `${fontSize}px`;
+
+      tl.set(el, { visibility: "visible", opacity: 0, scale: 0.94 }, g.start);
+      tl.to(
+        el,
+        { opacity: 1, scale: 1, duration: 0.12, ease: "power2.out" },
+        g.start
+      );
+      tl.to(
+        el,
+        { opacity: 0, duration: 0.10, ease: "power2.in" },
+        g.end - 0.10
+      );
+      tl.set(el, { opacity: 0, visibility: "hidden" }, g.end);
+    }
+
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

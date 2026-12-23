@@ -1,0 +1,75 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1a1817;
+      font-family: "Montserrat", sans-serif;
+    }
+    #s5-stage {
+      position: absolute;
+      inset: 0;
+    }
+    #s5-cam {
+      position: absolute;
+      inset: -6%;
+      width: 112%;
+      height: 112%;
+    }
+    #s5-art {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    #s5-tag-badge {
+      position: absolute;
+      top: 970px;
+      left: 128px;
+      width: 310px;
+      text-align: center;
+      padding: 14px 18px;
+      background: #c93b2b;
+      border: 5px solid #141210;
+      box-shadow: 8px 8px 0 #141210;
+      color: #facc15;
+      font-size: 38px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-5" data-width="1080" data-height="1920">
+    <div id="s5-stage" class="clip" data-start="0" data-duration="4.2">
+      <div id="s5-cam">
+        <img id="s5-art" src="assets/images/scene-5.jpg" alt="Back in Paris holding red tag" />
+      </div>
+      <div id="s5-tag-badge" data-var-text="tagText">SOLD × 2</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Arrival push onto his winking face
+    tl.fromTo(
+      "#s5-cam",
+      { scale: 1.0, y: 12 },
+      { scale: 1.07, y: 0, duration: 1.85, ease: "power2.inOut" },
+      0
+    );
+    // Punchline rapid zoom-in at local t=1.95s (19.25s global, on "sold it again")
+    tl.to(
+      "#s5-cam",
+      { scale: 1.19, y: -18, duration: 0.28, ease: "power3.out" },
+      1.95
+    );
+    // Bold inked stamp lands right with the punchline pop SFX and holds to the end
+    tl.fromTo(
+      "#s5-tag-badge",
+      { opacity: 0, scale: 1.65, rotation: -12 },
+      { opacity: 1, scale: 1, rotation: -3, duration: 0.28, ease: "back.out(1.7)" },
+      2.0
+    );
+    window.__timelines["scene-5"] = tl;
+  </script>
+</template>

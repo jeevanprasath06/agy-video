@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Montserrat", sans-serif;
+    }
+    #a2-stage {
+      position: absolute;
+      inset: 0;
+    }
+    #a2-plaque {
+      position: absolute;
+      top: 48px;
+      left: 64px;
+      padding: 12px 22px;
+      background: #f4e3c1;
+      border: 4px solid #141210;
+      box-shadow: 6px 6px 0 #141210;
+      opacity: 0;
+    }
+    #a2-kicker {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: #a62619;
+      text-transform: uppercase;
+    }
+    #a2-name {
+      margin-top: 2px;
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      color: #141210;
+      text-transform: uppercase;
+    }
+  </style>
+  <div id="root" data-composition-id="act-2-origin" data-width="1280" data-height="720">
+    <div id="a2-stage" class="clip" data-start="0" data-duration="21.94">
+      <div id="a2-plaque">
+        <div id="a2-kicker">BORDER CAPTAIN · 1514</div>
+        <div id="a2-name">GYÖRGY DÓZSA</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Local 1.60s = global 13.15s ("He was a border soldier...")
+    tl.fromTo(
+      "#a2-plaque",
+      { opacity: 0, x: -24, filter: "blur(5px)" },
+      { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+      1.6
+    );
+    tl.to(
+      "#a2-plaque",
+      { opacity: 0, x: -16, duration: 0.18, ease: "power2.in" },
+      5.5
+    );
+    window.__timelines["act-2-origin"] = tl;
+  </script>
+</template>

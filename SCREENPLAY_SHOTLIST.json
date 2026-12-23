@@ -1,0 +1,329 @@
+{
+  "project": "Hungary 1514 - Gyorgy Dozsa (Reference Epic Blueprint)",
+  "sourceVideo": "/home/sparkout/Downloads/WhatsApp Unknown 2026-12-22 at 4.47.39 PM/WhatsApp Video 2026-12-22 at 4.47.16 PM.mp4",
+  "format": {
+    "width": 848,
+    "height": 478,
+    "aspectRatio": "16:9",
+    "fps": 23.974,
+    "fpsRational": "45000/1877",
+    "durationSeconds": 199.921,
+    "totalFrames": 4793,
+    "recommendedUpgradeCanvas": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 23.974
+    }
+  },
+  "audioTelemetry": {
+    "lufsIntegrated": -17.7,
+    "lufsShortTermMax": -14.2,
+    "truePeakDb": -1.3,
+    "clippingEvents": 0,
+    "totalOnsets": 1221,
+    "wordsCountApprox": 436,
+    "wpm": 131
+  },
+  "acts": [
+    {
+      "id": "act-1",
+      "name": "Cold Open — Torture Hook",
+      "startSec": 0.0,
+      "endSec": 11.554,
+      "look": { "luma": 97.3, "contrast": 53.4, "saturation": 0.452, "warmth": 55.4 },
+      "musicMood": "Ominous low-end drone, tense strings, sizzling iron SFX",
+      "shots": [
+        {
+          "id": "B01",
+          "startSec": 0.0,
+          "endSec": 1.877,
+          "startFrame": 0,
+          "endFrame": 45,
+          "shotSize": "Tight Bust / ECU",
+          "cameraAngle": "Eye-level slightly low",
+          "cameraMotion": "Static pressure hold",
+          "animations": ["Red-hot spiked crown lowered by blacksmith tongs", "Eyes squeeze shut", "Scalp steam plumes", "Scream jaw drop"],
+          "transitionOut": "hard_cut",
+          "voSpeaker": "Narrator",
+          "voText": "They put a crown on his head, and it's glowing red hot.",
+          "sfxCue": ["iron_sizzle", "fire_crackle", "choked_gasp"]
+        },
+        {
+          "id": "B02",
+          "startSec": 1.877,
+          "endSec": 11.554,
+          "startFrame": 45,
+          "endFrame": 277,
+          "shotSize": "Wide Square -> Low-Angle Medium -> High Overhead -> ECU Mouth",
+          "cameraAngle": "Low-angle through foreground flames -> high overhead -> whip zoom",
+          "cameraMotion": "Push-in (5-7s) -> hard angle jump -> rapid whip zoom into screaming mouth (10.5s)",
+          "animations": ["Foreground 2D blazing fire layer", "Executioner posture sway", "Title slam HUNGARY 1540 (typo for 1514) at 9.0s"],
+          "transitionOut": "eye_match_cut",
+          "voSpeaker": "Narrator",
+          "voText": "He's sitting naked on an iron throne that's been heated in a burning fire. Hungary, 1514.",
+          "sfxCue": ["roaring_fire", "boom_title_slam_9.06s", "scream_echo"]
+        }
+      ]
+    },
+    {
+      "id": "act-2",
+      "name": "Flashback — The Border Hero & Peasant Army",
+      "startSec": 11.554,
+      "endSec": 33.494,
+      "look": { "luma": 122.2, "contrast": 48.7, "saturation": 0.39, "warmth": 23.6 },
+      "musicMood": "Uplifting heroic brass & strings swelling into march",
+      "shots": [
+        {
+          "id": "B03",
+          "startSec": 11.554,
+          "endSec": 17.477,
+          "startFrame": 277,
+          "endFrame": 419,
+          "shotSize": "ECU Eye -> Wide Profile Duel",
+          "cameraAngle": "Eye-level wide stage",
+          "cameraMotion": "Pull-back zoom out from tearful eyes -> locked duel frame",
+          "animations": ["Tear blink flashback transition", "Hero broadsword slash", "Comic airborne flip & disarm of Turkish captain"],
+          "transitionOut": "radial_zoom_blur",
+          "voSpeaker": "Narrator",
+          "voText": "A few months ago, he was a hero. He was a border soldier who beat a Turkish captain in a one-on-one duel.",
+          "sfxCue": ["sword_clang", "body_thud_16.98s"]
+        },
+        {
+          "id": "B04",
+          "startSec": 17.477,
+          "endSec": 21.606,
+          "startFrame": 419,
+          "endFrame": 518,
+          "shotSize": "Low-Angle Hero -> Profile Two-Shot",
+          "cameraAngle": "Low heroic angle -> eye-level profile",
+          "cameraMotion": "Subtle upward tilt on crowd shoulders",
+          "animations": ["Cheering peasants lifting hero", "Cardinal handing crusader banner pole"],
+          "transitionOut": "hard_cut",
+          "voSpeaker": "Narrator",
+          "voText": "Overnight, the whole country knows his name. So, the church hands the soldier an army.",
+          "sfxCue": ["crowd_cheer", "bell_chime"]
+        },
+        {
+          "id": "B05",
+          "startSec": 21.606,
+          "endSec": 33.494,
+          "startFrame": 518,
+          "endFrame": 803,
+          "shotSize": "OTS Hero -> Wide Army Panorama -> 2 Character Mediums",
+          "cameraAngle": "Over-the-shoulder -> wide sweeping panorama -> eye-level mediums",
+          "cameraMotion": "Horizontal lateral pan across thousands of farmers -> fast whip-pan right at 31.5s",
+          "animations": ["Flapping red-cross banners", "Pitchforks raised", "Awestruck farm boy & elderly farmer reactions"],
+          "transitionOut": "whip_pan_right",
+          "voSpeaker": "Narrator",
+          "voText": "The army of farmers. Tens of thousands of poor farmers, ready to fight a holy war against the Turks.",
+          "sfxCue": ["banner_flutter", "marching_murmur", "whip_whoosh"]
+        }
+      ]
+    },
+    {
+      "id": "act-3",
+      "name": "The Royal Court Betrayal",
+      "startSec": 33.494,
+      "endSec": 82.254,
+      "look": { "luma": 117.1, "contrast": 56.2, "saturation": 0.42, "warmth": 29.3 },
+      "musicMood": "Mischievous pizzicato strings & comedic brass hits under dialogue",
+      "shots": [
+        {
+          "id": "B06-B08",
+          "startSec": 33.494,
+          "endSec": 42.378,
+          "startFrame": 803,
+          "endFrame": 1016,
+          "shotSize": "Medium 3-Shot -> Balcony OTS -> Tight CUs",
+          "cameraAngle": "Eye-level + OTS looking down at farmer camp",
+          "cameraMotion": "Micro punch-in on Fat Lord shouting at 41.5s",
+          "animations": ["Gesticulating lords in ermine capes", "Red-faced comedic rage"],
+          "transitionOut": "hard_cut",
+          "voSpeaker": "Thin Lord & Fat Lord",
+          "voText": "But the rich lords are not happy. Wait! If the farmers are off fighting wars, who's doing the farming? We need more money than we already have. We can't allow this! Bring them back to work!",
+          "sfxCue": ["angry_grunt", "noble_slam_34.04s"]
+        },
+        {
+          "id": "B09-B14",
+          "startSec": 42.378,
+          "endSec": 61.691,
+          "startFrame": 1016,
+          "endFrame": 1479,
+          "shotSize": "Rear Tracking Follow -> Tight Medium Boy-King -> OTS Whisper -> Front Decree",
+          "cameraAngle": "Rear tracking -> eye-level tight medium",
+          "cameraMotion": "Forward tracking down cathedral red carpet -> push-in on sweating king",
+          "animations": ["Doors swinging open", "Volumetric sunlight beams", "Sweat droplets on king", "Lords whispering in ears", "Scroll unfurling"],
+          "transitionOut": "hard_cut",
+          "voSpeaker": "Narrator & Boy-King",
+          "voText": "So, the rich lords push the king to call the whole war off. The king stands before his court, sweating, while the lords whisper in his ear. To our brave soldier, by royal order, the holy war is cancelled!",
+          "sfxCue": ["heavy_doors", "whisper_fx", "parchment_unfurl"]
+        },
+        {
+          "id": "B15-B21",
+          "startSec": 61.691,
+          "endSec": 82.254,
+          "startFrame": 1479,
+          "endFrame": 1972,
+          "shotSize": "High Diagonal Wide -> ECU Tears -> Tight Court -> Two-Shot Cheek Squeeze -> Doorway Deep Focus",
+          "cameraAngle": "High diagonal hall -> ECU -> tight front -> deep-focus archway",
+          "cameraMotion": "3-subframe whip zoom (68.2-68.8s) -> comedic whip push-in (78s)",
+          "animations": ["Herald snatches banner", "Hero bows in humiliation", "Tears fall", "King adjusts ring", "Fat lord squeezes king's cheek"],
+          "transitionOut": "whip_pan_left",
+          "voSpeaker": "Narrator, Boy-King & Fat Lord",
+          "voText": "The soldier's face drops. You must give back everything you've earned and return your stinky, ugly army of peasants. Sorry, your brave soldiers, back to the fields, because if they don't work, the lords won't be able to afford their fifth castle. You weren't supposed to say that out loud.",
+          "sfxCue": ["decree_sting_61.65s", "comedic_record_halt", "grunt"]
+        }
+      ]
+    },
+    {
+      "id": "act-4",
+      "name": "The Peasant Revolt & Cavalry Slaughter",
+      "startSec": 82.254,
+      "endSec": 147.24,
+      "look": { "luma": 111.3, "contrast": 50.5, "saturation": 0.41, "warmth": 24.1 },
+      "musicMood": "Driving war percussion, low brass swells, galloping tempo",
+      "shots": [
+        {
+          "id": "B22-B25",
+          "startSec": 82.254,
+          "endSec": 104.695,
+          "startFrame": 1972,
+          "endFrame": 2510,
+          "shotSize": "Medium Torch Rally -> Wide Burning Castle -> Comic Splat -> Tower Window",
+          "cameraAngle": "Eye-level -> slow pull-back -> wide burning siege -> interior window pan",
+          "cameraMotion": "Pull-back revealing torchlit night march -> whip-pan to burning castle -> tower pan",
+          "animations": ["Blazing castle fire", "Rising smoke", "Comic noble flying & splatting on grass", "Terrified shivering lords"],
+          "transitionOut": "whip_pan_out",
+          "voSpeaker": "Narrator & Thin Lord",
+          "voText": "The soldier feels betrayed. So does the army of farmers. So, the army of farmers turns around and marches on the lords instead. Castles burn. Thousands of nobles die. For a few weeks, the army of farmers is winning. The lords are terrified, and they give him a name. Who does he think he is? The peasant king?",
+          "sfxCue": ["torch_whoosh", "castle_blaze", "comic_splat"]
+        },
+        {
+          "id": "B26-B27",
+          "startSec": 104.695,
+          "endSec": 114.247,
+          "startFrame": 2510,
+          "endFrame": 2739,
+          "shotSize": "Rear Silhouette -> Front ECU Warlord -> Wide Cavalry Pull-Back",
+          "cameraAngle": "Low silhouette -> intense ECU -> wide establishing pull-back",
+          "cameraMotion": "Whip-cut reveal -> slow dramatic pull-back exposing cavalry line",
+          "animations": ["Embers drifting past fur cloak", "Narrowed eyes & evil laugh", "Row of mounted knights ready"],
+          "transitionOut": "hard_cut",
+          "voSpeaker": "Narrator & Warlord",
+          "voText": "The most powerful lord in the land watches everything burn. Furious. Enough! Let's show them what a real army looks like. Ha ha ha!",
+          "sfxCue": ["low_boom", "evil_laugh", "horse_snorts"]
+        },
+        {
+          "id": "B28-B34",
+          "startSec": 114.247,
+          "endSec": 147.24,
+          "startFrame": 2739,
+          "endFrame": 3530,
+          "shotSize": "Wide Siege -> Ground Pebbles -> OTS Horizon Dust -> Low Charge -> Bird's-Eye -> Melee -> Crowd Crush",
+          "cameraAngle": "Ground-level ankle shot -> low front charge -> overhead bird's-eye -> dynamic melee",
+          "cameraMotion": "Camera shake on pebbles -> rapid multi-angle battle cuts + 5-subframe impact flash (143.0-143.45s)",
+          "animations": ["Bouncing cobblestones", "Pink horizon dust cloud", "Charging steel lancers", "Sword parry sparks", "Punched knight flying", "Hero cradling dying farm boy"],
+          "transitionOut": "hard_cut",
+          "voSpeaker": "Narrator",
+          "voText": "The army of farmers has a big fortress surrounded. Then, the ground starts to shake. Out of the dust comes the real army. Thousands of knights in steel armor, on horseback, charging straight at them. And so, the battle begins. Pitchforks and farm tools against swords and armor.",
+          "sfxCue": ["ground_rumble", "hoofbeats_thunder", "sword_clashes", "battle_cries"]
+        }
+      ]
+    },
+    {
+      "id": "act-5",
+      "name": "Climax — Fiery Execution & Brutal Punishment",
+      "startSec": 147.24,
+      "endSec": 188.0,
+      "look": { "luma": 99.2, "contrast": 51.5, "saturation": 0.433, "warmth": 40.9 },
+      "musicMood": "Tragic dark cello, muffled dread pulse, stark silence beats",
+      "shots": [
+        {
+          "id": "B35-B36",
+          "startSec": 147.24,
+          "endSec": 162.423,
+          "startFrame": 3530,
+          "endFrame": 3894,
+          "shotSize": "Wide Tracking Drag -> Low OTS Warlord -> ECU Smile -> Flame Wipe -> Callback Iron Throne",
+          "cameraAngle": "Side tracking -> low heroic villain OTS -> ECU -> wide square",
+          "cameraMotion": "Side drag track -> punch-in ECU -> Elemental Flame Wipe across frame (155s)",
+          "animations": ["Knights dragging chained prisoner", "Torch fire", "Full-frame orange flame wipe", "Tongs lifting burning iron crown", "Callback to opening throne"],
+          "transitionOut": "hard_cut",
+          "voSpeaker": "Narrator & Warlord",
+          "voText": "It's not a battle. It's a slaughter. The army of farmers is crushed, and the soldier is dragged away in chains. So, the peasant king wants a crown? Then I'll give him a crown. An iron throne, an iron crown, an iron staff in his hand, all of it straight out of the fire.",
+          "sfxCue": ["chain_drag", "flame_whoosh", "metal_clink"]
+        },
+        {
+          "id": "B37-B39",
+          "startSec": 162.423,
+          "endSec": 181.86,
+          "startFrame": 3894,
+          "endFrame": 4360,
+          "shotSize": "OTS Little Brother -> Front Scream -> High Square Starved Farmers -> Tongs & Pincers",
+          "cameraAngle": "OTS past glowing crown -> straight front -> high square -> tight pincer whip-cuts",
+          "cameraMotion": "Whip-cuts across executioner pincers & terrified peasants",
+          "animations": ["Foreground fire occludes off-screen gore", "Bloodshot tearing eyes", "Executioner pulling flesh with glowing pincers", "Starved farmers trembling"],
+          "transitionOut": "hard_cut",
+          "voSpeaker": "Narrator & Executioner",
+          "voText": "They cut his little brother into three pieces right in front of him, even as he begs them to stop. Then they bring in men from his army of farmers, starved for days. The executioner rips pieces from his body with hot pincers and gives the order: Eat! Anyone who says no is killed on the spot. The rest, eat.",
+          "sfxCue": ["sword_swish", "scream", "command_eat_178.56s", "sizzle"]
+        },
+        {
+          "id": "B40a",
+          "startSec": 181.86,
+          "endSec": 188.0,
+          "startFrame": 4360,
+          "endFrame": 4507,
+          "shotSize": "Medium Throne Slump -> Close-up Wooden Chest",
+          "cameraAngle": "Front eye-level -> slight high angle on chest",
+          "cameraMotion": "Static solemn beat -> hard cut to chest lid drop",
+          "animations": ["Dozsa slumping lifeless in iron chair", "Body piece dropped into chest & lid snapped shut"],
+          "transitionOut": "hard_cut",
+          "voSpeaker": "Narrator",
+          "voText": "The peasant king dies on that throne. His body is cut into four pieces",
+          "sfxCue": ["somber_cello", "chest_slam"]
+        }
+      ]
+    },
+    {
+      "id": "act-6",
+      "name": "Ironic Epilogue — The Real Crown",
+      "startSec": 188.0,
+      "endSec": 200.05,
+      "look": { "luma": 112.6, "contrast": 45.4, "saturation": 0.33, "warmth": 25.0 },
+      "musicMood": "Solemn ironic liturgical organ & swelling strings",
+      "shots": [
+        {
+          "id": "B40b-B41",
+          "startSec": 188.0,
+          "endSec": 193.79,
+          "startFrame": 4507,
+          "endFrame": 4646,
+          "shotSize": "Side Tracking Horse -> Medium Townsman Chest Reveal",
+          "cameraAngle": "Side tracking -> eye-level medium",
+          "cameraMotion": "Smooth lateral gallop track past castle wall -> static shock reaction",
+          "animations": ["Armored courier galloping with chest", "Townsman opening chest & recoiling in horror"],
+          "transitionOut": "hard_cut",
+          "voSpeaker": "Narrator",
+          "voText": "and sent to four cities as a warning.",
+          "sfxCue": ["horse_gallop", "creaking_chest", "gasp"]
+        },
+        {
+          "id": "B42",
+          "startSec": 193.79,
+          "endSec": 200.05,
+          "startFrame": 4646,
+          "endFrame": 4796,
+          "shotSize": "Centered Medium Throne -> Symphonic Wide Cathedral Pull-Back",
+          "cameraAngle": "Dead-center symmetrical eye-level",
+          "cameraMotion": "Slow majestic continuous dolly-out (196-200s) revealing entire stained-glass cathedral",
+          "animations": ["Warlord removes black fur hat", "Places jeweled golden crown on his head (symmetrical mirror of B01 fiery crown)", "Rows of kneeling peasants under stained-glass sunbeams"],
+          "transitionOut": "end_hold",
+          "voSpeaker": "Narrator",
+          "voText": "And the lord who crowned him with fire? Twelve years later, he gets the real crown. He becomes King of Hungary.",
+          "sfxCue": ["cathedral_organ_swell", "final_chord_fade"]
+        }
+      ]
+    }
+  ]
+}

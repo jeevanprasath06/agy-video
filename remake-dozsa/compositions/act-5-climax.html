@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    #a5-stage {
+      position: absolute;
+      inset: 0;
+    }
+    #a5-fireglow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        ellipse at 50% 95%,
+        rgba(255, 92, 20, 0.2) 0%,
+        rgba(255, 92, 20, 0) 58%
+      );
+      opacity: 0.35;
+    }
+  </style>
+  <div id="root" data-composition-id="act-5-climax" data-width="1280" data-height="720">
+    <div id="a5-stage" class="clip" data-start="0" data-duration="40.76">
+      <div id="a5-fireglow" data-layout-ignore></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Continuous warm inferno edge glow during execution sequence (no repeat: -1)
+    tl.fromTo(
+      "#a5-fireglow",
+      { opacity: 0.25 },
+      { opacity: 0.72, duration: 2.0, ease: "power2.inOut", repeat: 18, yoyo: true },
+      0
+    );
+    window.__timelines["act-5-climax"] = tl;
+  </script>
+</template>

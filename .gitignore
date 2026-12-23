@@ -1,0 +1,14 @@
+# HyperFrames local caches and render artifacts
+**/.hyperframes/
+**/.thumbnails/
+**/.transcode-cache/
+**/.waveform-cache/
+**/node_modules/
+
+# Large media files (>100 MB GitHub limit; kept locally on disk)
+export/dozsa-1514-upgraded.mp4
+remake-dozsa/assets/video/source-hd.mp4
+
+# OS / editor noise
+.DS_Store
+*.log

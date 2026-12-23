@@ -1,0 +1,157 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Montserrat", sans-serif;
+    }
+    #cap-stage {
+      position: absolute;
+      inset: 0;
+      overflow: visible;
+    }
+    .cap-line {
+      position: absolute;
+      top: 576px;
+      left: 0;
+      right: 0;
+      margin: 0 auto;
+      width: fit-content;
+      max-width: 980px;
+      padding: 8px 22px;
+      border-radius: 10px;
+      background: rgba(20, 18, 16, 0.78);
+      text-align: center;
+      overflow: visible;
+      opacity: 0;
+      visibility: hidden;
+      font-weight: 800;
+      line-height: 1.22;
+      letter-spacing: -0.015em;
+      color: var(--subtitleColor, #fff7e6);
+      text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.9);
+    }
+    .cap-dialogue {
+      color: var(--dialogueColor, #facc15);
+      font-style: italic;
+    }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1280" data-height="720">
+    <div id="cap-stage" class="clip" data-start="0" data-duration="199.921">
+      <div id="c01" class="cap-line">They put a crown on his head, and it's glowing red hot.</div>
+      <div id="c02" class="cap-line">He's sitting naked on an iron throne heated in a burning fire.</div>
+      <div id="c04" class="cap-line">A few months ago, he was a hero.</div>
+      <div id="c05" class="cap-line">A border soldier who beat a Turkish captain in a duel.</div>
+      <div id="c06" class="cap-line">Overnight, the whole country knows his name.</div>
+      <div id="c07" class="cap-line">So the church hands the soldier an army—the army of farmers.</div>
+      <div id="c08" class="cap-line">Tens of thousands of poor farmers ready for a holy war.</div>
+      <div id="c09" class="cap-line">But the rich lords are not happy.</div>
+      <div id="c10" class="cap-line cap-dialogue">"Wait! If the farmers fight wars, who's doing the farming?"</div>
+      <div id="c11" class="cap-line cap-dialogue">"We need more money than we already have."</div>
+      <div id="c12" class="cap-line cap-dialogue">"We can't allow this! Bring them back to work!"</div>
+      <div id="c13" class="cap-line">So the rich lords push the king to call the whole war off.</div>
+      <div id="c14" class="cap-line">The king stands before his court, sweating, as lords whisper.</div>
+      <div id="c15" class="cap-line cap-dialogue">"To our brave soldier: by royal order, the holy war is cancelled!"</div>
+      <div id="c16" class="cap-line">The soldier's face drops.</div>
+      <div id="c17" class="cap-line cap-dialogue">"Give back everything you've earned and return your ugly peasants."</div>
+      <div id="c18" class="cap-line cap-dialogue">"Sorry—your brave soldiers, back to the fields."</div>
+      <div id="c19" class="cap-line cap-dialogue">"Or the lords won't afford their fifth castle."</div>
+      <div id="c20" class="cap-line cap-dialogue">"You weren't supposed to say that out loud."</div>
+      <div id="c21" class="cap-line">The soldier feels betrayed. So does the army of farmers.</div>
+      <div id="c22" class="cap-line">So the army of farmers marches on the lords instead.</div>
+      <div id="c23" class="cap-line">Castles burn. Thousands of nobles die.</div>
+      <div id="c24" class="cap-line">For a few weeks, the army of farmers is winning.</div>
+      <div id="c25" class="cap-line">The lords are terrified, and they give him a name.</div>
+      <div id="c26" class="cap-line cap-dialogue">"Who does he think he is? The peasant king?"</div>
+      <div id="c27" class="cap-line">The most powerful lord watches everything burn. Furious.</div>
+      <div id="c28" class="cap-line cap-dialogue">"Enough! Let's show them what a real army looks like."</div>
+      <div id="c29" class="cap-line">The army of farmers has a fortress surrounded.</div>
+      <div id="c30" class="cap-line">Then, the ground starts to shake.</div>
+      <div id="c31" class="cap-line">Out of the dust comes the real army—knights charging straight at them.</div>
+      <div id="c32" class="cap-line">And so, the battle begins.</div>
+      <div id="c32b" class="cap-line">Pitchforks and farm tools against swords and armor.</div>
+      <div id="c33" class="cap-line">It's not a battle. It's a slaughter.</div>
+      <div id="c34" class="cap-line">The army of farmers is crushed, and he's dragged away in chains.</div>
+      <div id="c35" class="cap-line cap-dialogue">"So, the peasant king wants a crown? Then I'll give him a crown."</div>
+      <div id="c36" class="cap-line">An iron throne, an iron crown, an iron staff—straight from the fire.</div>
+      <div id="c37" class="cap-line">They cut his little brother in three right in front of him.</div>
+      <div id="c38" class="cap-line">Then they bring in men from his army, starved for days.</div>
+      <div id="c39" class="cap-line">The executioner rips pieces with hot pincers and orders: <span class="cap-dialogue">"Eat!"</span></div>
+      <div id="c40" class="cap-line">Anyone who says no is killed on the spot. The rest, eat.</div>
+      <div id="c41" class="cap-line">The peasant king dies on that throne.</div>
+      <div id="c42" class="cap-line">His body is cut into four pieces and sent as a warning.</div>
+      <div id="c43" class="cap-line">And the lord who crowned him with fire? Twelve years later...</div>
+      <div id="c44" class="cap-line">He gets the real crown. He becomes King of Hungary.</div>
+    </div>
+  </div>
+  <script>
+    const cues = [
+      { id: "#c01", start: 0.12, end: 3.55 },
+      { id: "#c02", start: 3.85, end: 8.15 },
+      { id: "#c04", start: 10.85, end: 12.80 },
+      { id: "#c05", start: 13.10, end: 17.25 },
+      { id: "#c06", start: 17.65, end: 20.30 },
+      { id: "#c07", start: 20.70, end: 25.15 },
+      { id: "#c08", start: 25.55, end: 30.75 },
+      { id: "#c09", start: 31.20, end: 33.35 },
+      { id: "#c10", start: 33.78, end: 38.22 },
+      { id: "#c11", start: 38.58, end: 40.86 },
+      { id: "#c12", start: 41.10, end: 43.55 },
+      { id: "#c13", start: 43.92, end: 47.82 },
+      { id: "#c14", start: 48.24, end: 52.76 },
+      { id: "#c15", start: 53.40, end: 59.54 },
+      { id: "#c16", start: 59.98, end: 61.58 },
+      { id: "#c17", start: 62.08, end: 67.60 },
+      { id: "#c18", start: 68.28, end: 72.55 },
+      { id: "#c19", start: 73.02, end: 77.26 },
+      { id: "#c20", start: 77.86, end: 80.15 },
+      { id: "#c21", start: 80.70, end: 84.46 },
+      { id: "#c22", start: 84.88, end: 89.36 },
+      { id: "#c23", start: 89.68, end: 92.72 },
+      { id: "#c24", start: 93.10, end: 95.98 },
+      { id: "#c25", start: 96.60, end: 99.90 },
+      { id: "#c26", start: 100.28, end: 102.84 },
+      { id: "#c27", start: 103.54, end: 108.15 },
+      { id: "#c28", start: 108.60, end: 112.80 },
+      { id: "#c29", start: 113.85, end: 117.20 },
+      { id: "#c30", start: 117.58, end: 119.66 },
+      { id: "#c31", start: 120.10, end: 127.26 },
+      { id: "#c32", start: 127.80, end: 129.80 },
+      { id: "#c32b", start: 130.00, end: 133.52 },
+      { id: "#c33", start: 141.88, end: 144.42 },
+      { id: "#c34", start: 144.85, end: 149.68 },
+      { id: "#c35", start: 150.88, end: 155.00 },
+      { id: "#c36", start: 155.60, end: 162.80 },
+      { id: "#c37", start: 163.16, end: 168.55 },
+      { id: "#c38", start: 168.85, end: 173.02 },
+      { id: "#c39", start: 173.40, end: 178.80 },
+      { id: "#c40", start: 179.15, end: 183.60 },
+      { id: "#c41", start: 183.90, end: 186.25 },
+      { id: "#c42", start: 186.68, end: 190.95 },
+      { id: "#c43", start: 192.45, end: 195.68 },
+      { id: "#c44", start: 195.80, end: 199.65 }
+    ];
+
+    const tl = gsap.timeline({ paused: true });
+
+    for (const c of cues) {
+      const el = document.querySelector(c.id);
+      const { fontSize } = window.__hyperframes.fitTextFontSize(el.textContent.trim(), {
+        fontFamily: "Montserrat",
+        fontWeight: 800,
+        maxWidth: 960,
+        baseSize: 32,
+        minSize: 24
+      });
+      el.style.fontSize = `${fontSize}px`;
+
+      tl.set(el, { visibility: "visible", opacity: 0 }, c.start);
+      tl.to(el, { opacity: 1, duration: 0.1, ease: "power2.out" }, c.start);
+      tl.to(el, { opacity: 0, duration: 0.08, ease: "power2.in" }, c.end - 0.08);
+      tl.set(el, { opacity: 0, visibility: "hidden" }, c.end);
+    }
+
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

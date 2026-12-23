@@ -1,0 +1,109 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1a1817;
+      font-family: "Montserrat", sans-serif;
+    }
+    #s1-stage {
+      position: absolute;
+      inset: 0;
+    }
+    #s1-cam {
+      position: absolute;
+      inset: -4%;
+      width: 108%;
+      height: 108%;
+    }
+    #s1-art {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    #s1-birds {
+      position: absolute;
+      top: 330px;
+      left: 160px;
+      width: 240px;
+      height: 120px;
+      pointer-events: none;
+    }
+    #s1-sunbeam {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        125deg,
+        rgba(255, 224, 148, 0.16) 0%,
+        rgba(255, 224, 148, 0) 48%
+      );
+    }
+    #s1-location {
+      position: absolute;
+      top: 316px;
+      left: 130px;
+      padding: 12px 26px;
+      background: #f4e3c1;
+      border: 4px solid #141210;
+      box-shadow: 6px 6px 0 #141210;
+      color: #141210;
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-1" data-width="1080" data-height="1920">
+    <div id="s1-stage" class="clip" data-start="0" data-duration="4.2">
+      <div id="s1-cam">
+        <img id="s1-art" src="assets/images/scene-1.jpg" alt="1925 Paris Eiffel Tower" />
+        <div id="s1-sunbeam" data-layout-ignore></div>
+        <svg id="s1-birds" viewBox="0 0 240 120" fill="none" data-layout-ignore>
+          <path d="M22 48 Q32 36 42 46 Q52 36 62 48" stroke="#2B2118" stroke-width="3.2" stroke-linecap="round" />
+          <path d="M98 28 Q106 18 114 26 Q122 18 130 28" stroke="#2B2118" stroke-width="2.6" stroke-linecap="round" />
+          <path d="M164 62 Q171 54 178 60 Q185 54 192 62" stroke="#2B2118" stroke-width="2.4" stroke-linecap="round" />
+        </svg>
+      </div>
+      <div id="s1-location">PARIS · 1925</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Continuous gentle golden-hour push-in from frame 0
+    tl.fromTo(
+      "#s1-cam",
+      { scale: 1.0, x: 0, y: 0 },
+      { scale: 1.08, x: -10, y: -14, duration: 4.0, ease: "power2.inOut" },
+      0
+    );
+    // Subtle drifting birds across the Paris sunset
+    tl.fromTo(
+      "#s1-birds",
+      { x: -30, y: 8, opacity: 0.78 },
+      { x: 95, y: -22, opacity: 0.92, duration: 4.1, ease: "none" },
+      0
+    );
+    // Editorial location stamp lands cleanly inside safe zone, holds still, exits before cut
+    tl.fromTo(
+      "#s1-location",
+      { opacity: 0, scale: 1.14, filter: "blur(6px)" },
+      { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.24, ease: "power4.out" },
+      0.22
+    );
+    tl.to(
+      "#s1-location",
+      { opacity: 0, filter: "blur(4px)", duration: 0.16, ease: "power2.in" },
+      1.75
+    );
+    // Fast whip push on last 5 frames leading into scene-2
+    tl.to(
+      "#s1-cam",
+      { x: -95, filter: "blur(8px)", duration: 0.15, ease: "power3.in" },
+      4.02
+    );
+    window.__timelines["scene-1"] = tl;
+  </script>
+</template>

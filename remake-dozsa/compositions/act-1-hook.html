@@ -1,0 +1,92 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Montserrat", sans-serif;
+    }
+    #a1-stage {
+      position: absolute;
+      inset: 0;
+    }
+    #a1-fireglow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        ellipse at 50% 92%,
+        rgba(255, 107, 26, 0.22) 0%,
+        rgba(255, 107, 26, 0) 56%
+      );
+      opacity: 0.5;
+    }
+    /* Crisp opaque graphic-novel card covering the original "HUNGARY 1540" typo (8.35s - 10.70s) */
+    #a1-title-card {
+      position: absolute;
+      left: 320px;
+      top: 232px;
+      width: 640px;
+      height: 242px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #141210;
+      border: 5px solid #e8a849;
+      box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.88);
+      opacity: 0;
+    }
+    #a1-country {
+      font-size: 62px;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      line-height: 1.04;
+      color: #fff7e6;
+    }
+    #a1-year {
+      margin-top: 6px;
+      font-size: 74px;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+      line-height: 1;
+      color: #facc15;
+    }
+  </style>
+  <div id="root" data-composition-id="act-1-hook" data-width="1280" data-height="720">
+    <div id="a1-stage" class="clip" data-start="0" data-duration="11.554">
+      <div id="a1-fireglow" data-layout-ignore></div>
+      <div id="a1-title-card">
+        <div id="a1-country" data-var-text="titleLine1">HUNGARY</div>
+        <div id="a1-year" data-var-text="titleYear">1514</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Subtle inferno rim warmth across the cold open
+    tl.fromTo(
+      "#a1-fireglow",
+      { opacity: 0.35 },
+      { opacity: 0.85, duration: 2.2, ease: "power2.inOut", repeat: 4, yoyo: true },
+      0
+    );
+    // Fully cover "1540" (8.35s -> 10.75s) and scale out with the 10.2s camera zoom into the scream
+    tl.fromTo(
+      "#a1-title-card",
+      { opacity: 0, scale: 1.16, filter: "blur(6px)" },
+      { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" },
+      8.35
+    );
+    tl.to(
+      "#a1-title-card",
+      { scale: 1.48, duration: 0.45, ease: "power2.in" },
+      10.25
+    );
+    tl.to(
+      "#a1-title-card",
+      { opacity: 0, filter: "blur(6px)", duration: 0.14, ease: "power3.in" },
+      10.58
+    );
+    window.__timelines["act-1-hook"] = tl;
+  </script>
+</template>

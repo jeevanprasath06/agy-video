@@ -1,0 +1,273 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"tagText","type":"string","label":"Punchline Tag","default":"SOLD × 2"},
+    {"id":"captionColor","type":"color","label":"Caption Color","default":"#FACC15"},
+    {"id":"accentColor","type":"color","label":"Stamp Accent","default":"#C93B2B"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #1a1817;
+        --parchment: #f4e3c1;
+        --amber: #e8a849;
+        --captionColor: #facc15;
+        --accentColor: #c93b2b;
+        --ink: #141210;
+        --font-display: "Montserrat", sans-serif;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      #bg-base {
+        position: absolute;
+        inset: 0;
+        background: var(--ground);
+        z-index: 0;
+      }
+      .scene-host {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+      }
+      #captions {
+        position: absolute;
+        inset: 0;
+        z-index: 10;
+        pointer-events: none;
+      }
+      #vignette-layer {
+        position: absolute;
+        inset: 0;
+        z-index: 8;
+        pointer-events: none;
+        background: radial-gradient(
+          ellipse at 50% 45%,
+          rgba(20, 18, 16, 0) 58%,
+          rgba(20, 18, 16, 0.34) 100%
+        );
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="21.5"
+      data-fps="30"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="bg-base" data-layout-ignore></div>
+
+      <div
+        id="scene-1"
+        class="clip scene-host"
+        data-composition-id="scene-1"
+        data-composition-src="compositions/scene-1.html"
+        data-start="0"
+        data-duration="4.2"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="scene-2"
+        class="clip scene-host"
+        data-composition-id="scene-2"
+        data-composition-src="compositions/scene-2.html"
+        data-start="4.2"
+        data-duration="4.9"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="scene-3"
+        class="clip scene-host"
+        data-composition-id="scene-3"
+        data-composition-src="compositions/scene-3.html"
+        data-start="9.1"
+        data-duration="3.0"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="scene-4a"
+        class="clip scene-host"
+        data-composition-id="scene-4a"
+        data-composition-src="compositions/scene-4a.html"
+        data-start="12.1"
+        data-duration="2.8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="scene-4b"
+        class="clip scene-host"
+        data-composition-id="scene-4b"
+        data-composition-src="compositions/scene-4b.html"
+        data-start="14.9"
+        data-duration="2.4"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="scene-5"
+        class="clip scene-host"
+        data-composition-id="scene-5"
+        data-composition-src="compositions/scene-5.html"
+        data-start="17.3"
+        data-duration="4.2"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div id="vignette-layer" data-layout-ignore></div>
+
+      <div
+        id="captions"
+        class="clip"
+        data-composition-id="captions"
+        data-composition-src="compositions/captions.html"
+        data-start="0"
+        data-duration="21.5"
+        data-track-index="1"
+        data-track-kind="captions"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <!-- Voiceover -->
+      <audio
+        id="voice-narration"
+        class="clip"
+        src="assets/voice/narration.mp3"
+        data-start="0.2"
+        data-duration="19.95"
+        data-volume="1.25"
+        data-track-index="2"
+      ></audio>
+
+      <!-- Sound Effects (non-overlapping single lane) -->
+      <audio
+        id="sfx-whoosh-1"
+        class="clip"
+        src="assets/sfx/whoosh-short.mp3"
+        data-start="4.2"
+        data-media-start="0.03"
+        data-duration="0.50"
+        data-volume="0.55"
+        data-track-index="3"
+      ></audio>
+
+      <audio
+        id="sfx-stamp"
+        class="clip"
+        src="assets/sfx/pop.mp3"
+        data-start="5.02"
+        data-media-start="0.08"
+        data-duration="0.45"
+        data-volume="0.65"
+        data-track-index="3"
+      ></audio>
+
+      <audio
+        id="sfx-cash"
+        class="clip"
+        src="assets/sfx/sparkle.mp3"
+        data-start="9.35"
+        data-media-start="0.01"
+        data-duration="0.80"
+        data-volume="0.42"
+        data-track-index="3"
+      ></audio>
+
+      <audio
+        id="sfx-whoosh-2"
+        class="clip"
+        src="assets/sfx/whoosh.mp3"
+        data-start="12.1"
+        data-media-start="0.03"
+        data-duration="0.50"
+        data-volume="0.55"
+        data-track-index="3"
+      ></audio>
+
+      <audio
+        id="sfx-paper"
+        class="clip"
+        src="assets/sfx/click.mp3"
+        data-start="14.92"
+        data-media-start="0.01"
+        data-duration="0.34"
+        data-volume="0.60"
+        data-track-index="3"
+      ></audio>
+
+      <audio
+        id="sfx-punch-bass"
+        class="clip"
+        src="assets/sfx/impact-bass-1.mp3"
+        data-start="17.3"
+        data-media-start="0.02"
+        data-duration="1.50"
+        data-volume="0.38"
+        data-track-index="3"
+      ></audio>
+
+      <audio
+        id="sfx-sold-again"
+        class="clip"
+        src="assets/sfx/pop.mp3"
+        data-start="19.32"
+        data-media-start="0.08"
+        data-duration="0.50"
+        data-volume="0.75"
+        data-track-index="3"
+      ></audio>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
